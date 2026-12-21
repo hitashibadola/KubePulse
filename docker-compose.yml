@@ -1,0 +1,11 @@
+services:
+  kubepulse:
+    build: .
+    ports:
+      - "8000:8000"          # open http://localhost:8000
+    env_file:
+      - ./backend/.env       # TODO (YOU): create it first: cp backend/.env.example backend/.env
+    volumes:
+      # Models are mounted, not baked in: retrain, copy the .pkl files, then restart (no rebuild)
+      - ./backend/saved_models:/app/backend/saved_models
+    restart: unless-stopped

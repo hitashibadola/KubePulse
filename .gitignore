@@ -1,0 +1,20 @@
+# Secrets: never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+backend/static/
+
+# Notebook and data
+.ipynb_checkpoints/
+kubepulse_dataset.csv
+*.tgz
+
+.DS_Store
